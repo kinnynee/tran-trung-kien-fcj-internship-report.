@@ -12,7 +12,7 @@ Bạn cần Git để tải mã nguồn từ repository FLASHRUSH và Node.js đ
 
 Bắt đầu với DynamoDB và SQS, sau đó tạo Cognito, log groups, IAM roles, Lambda và API Gateway. Cognito cần có trước khi tích hợp Lambda và JWT. Tiếp theo là S3 và CloudFront để phục vụ giao diện, SNS và CloudWatch để giám sát. Khi cấu hình xong, bạn sẽ build ứng dụng, chạy các ca kiểm thử rồi dọn dẹp tài nguyên. Các bước cụ thể nằm trong [phần triển khai hạ tầng]({{< relref "/5-Workshop/5.3-Infrastructure/" >}}).
 
-Các mục 5.3.10 và 5.7 có ảnh cấu hình Cognito, JWT và cấu trúc bảng. Một số ảnh trong workshop được chụp từ các lần thực hành trước; khi làm theo, hãy dùng giá trị trong hướng dẫn hiện tại. Việc dựng lại toàn bộ hệ thống bằng Console và kiểm thử từ đầu đến cuối vẫn chưa có kết quả xác nhận. Các ca kiểm thử mô tả thao tác cần thực hiện, chưa được ghi nhận là đã đạt.
+Xem ảnh cấu hình Cognito, JWT và cấu trúc bảng tại [5.3.10 Cognito]({{< relref "/5-Workshop/5.3-Infrastructure/5.3.10-Cognito/" >}}), hướng dẫn kiểm thử tại [5.5 Kiểm thử và giám sát]({{< relref "/5-Workshop/5.5-Testing-and-monitoring/" >}}) và phần trình diễn ứng dụng trong [video demo](https://drive.google.com/file/d/1z2h2QY49NK0k1uhfzepWNxZrbwsTr-Vi/view?usp=sharing). Một số ảnh trong workshop được chụp từ các lần thực hành trước; khi làm theo, hãy dùng giá trị trong hướng dẫn hiện tại. Việc dựng lại toàn bộ hệ thống bằng Console và kiểm thử từ đầu đến cuối vẫn chưa có kết quả xác nhận. Các ca kiểm thử mô tả thao tác cần thực hiện, chưa được ghi nhận là đã đạt.
 
 ## Nội dung
 

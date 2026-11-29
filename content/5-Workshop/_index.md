@@ -10,7 +10,7 @@ You need Git to download the source code from the FLASHRUSH repository and Node.
 
 Start with DynamoDB and SQS, then create Cognito, log groups, IAM roles, Lambda, and API Gateway. Cognito must be in place before you integrate Lambda and JWT. Next, set up S3 and CloudFront to serve the frontend, followed by SNS and CloudWatch for monitoring. Once the configuration is complete, build the application, run the tests, and clean up the resources. Follow the steps in the [infrastructure guide]({{< relref "/5-Workshop/5.3-Infrastructure/" >}}).
 
-Sections 5.3.10 and 5.7 include screenshots of Cognito, JWT, and table schemas. Some workshop screenshots come from earlier lab sessions; use the values in the current instructions when following along. A complete Console rebuild and end-to-end testing still have no confirmed results. The test cases describe the steps to perform and have not been recorded as passed.
+See [5.3.10 Cognito]({{< relref "/5-Workshop/5.3-Infrastructure/5.3.10-Cognito/" >}}) for screenshots of Cognito, JWT, and table schemas, [5.5 Testing and monitoring]({{< relref "/5-Workshop/5.5-Testing-and-monitoring/" >}}) for test instructions, and the [demo video](https://drive.google.com/file/d/1z2h2QY49NK0k1uhfzepWNxZrbwsTr-Vi/view?usp=sharing) for the application demonstration. Some workshop screenshots come from earlier lab sessions; use the values in the current instructions when following along. A complete Console rebuild and end-to-end testing still have no confirmed results. The test cases describe the steps to perform and have not been recorded as passed.
 
 ## Contents
 
