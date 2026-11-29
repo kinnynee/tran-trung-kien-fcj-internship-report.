@@ -1,0 +1,13 @@
+# Hugo generated files
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Local work and editor recovery files
+/.work/
+*.dtmp
+.$*.bkp
+
+# OS metadata
+.DS_Store
+Thumbs.db
