@@ -154,7 +154,7 @@ Biểu mẫu CloudFront chưa có trường Functions. Dự trù riêng 0,001 US
 
 Bản nhập trong Console hiển thị 1,29 USD: dòng lưu trữ DynamoDB tính 0,5 GB là 0 USD, trong khi bản công khai tính 0,125 USD. Bản nháp còn một dòng Cognito chưa cấu hình do lỗi tải giá trong Console. Dùng link công khai và file xuất để tham chiếu khi nộp; bản nháp trong Console chưa thay thế được bản đầy đủ.
 
-Ngân sách theo dõi đề xuất là 5 USD/tháng để có khoảng dự phòng khi thực hành. Đây là ngưỡng ngân sách, không phải kết quả Calculator hay giới hạn tự dừng chi tiêu; chưa tạo AWS Budget hoặc cảnh báo ngân sách trong lần lập dự toán này. Khoản phân bổ trong Worklog được giữ riêng. Chưa xác minh hóa đơn thực tế vì widget chi phí trên Console báo thiếu quyền. Sau khi chạy lab, đối chiếu Billing/Cost Explorer bằng quyền được cấp và dọn tài nguyên thuộc phạm vi của mình sau khi lưu bằng chứng.
+Ngân sách theo dõi đề xuất là 5 USD/tháng để có khoảng dự phòng khi thực hành. Đây là ngưỡng ngân sách, không phải kết quả Calculator hay giới hạn tự dừng chi tiêu; chưa tạo AWS Budget hoặc cảnh báo ngân sách trong lần lập dự toán này. Chưa xác minh hóa đơn thực tế vì widget chi phí trên Console báo thiếu quyền. Sau khi chạy lab, đối chiếu Billing/Cost Explorer bằng quyền được cấp và dọn tài nguyên thuộc phạm vi của mình sau khi lưu bằng chứng.
 
 ## 8. Rủi ro và phương án xử lý
 

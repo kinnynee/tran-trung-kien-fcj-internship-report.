@@ -154,7 +154,7 @@ The CloudFront form did not provide a Functions input. Budget a separate USD 0.0
 
 The imported Console draft displays USD 1.29: its DynamoDB storage line prices 0.5 GB at zero, while the public estimate includes USD 0.125 for storage. The draft also retains an unconfigured Cognito line after a Console pricing error. Use the public link and downloaded export as the submission reference; the Console draft is not a complete substitute.
 
-A proposed USD 5/month monitoring budget provides room for lab variations. It is a budget threshold, not a Calculator result or spending cap; no AWS Budget or alert was created during this estimate. Worklog allocations remain separate. Actual account charges were not verified because the Console cost widget denied access. Check Billing/Cost Explorer with authorized access after running the lab, and clean up owned resources after preserving evidence.
+A proposed USD 5/month monitoring budget provides room for lab variations. It is a budget threshold, not a Calculator result or spending cap; no AWS Budget or alert was created during this estimate. Actual account charges were not verified because the Console cost widget denied access. Check Billing/Cost Explorer with authorized access after running the lab, and clean up owned resources after preserving evidence.
 
 ## 8. Risks and mitigation
 
