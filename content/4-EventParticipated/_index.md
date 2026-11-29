@@ -8,7 +8,9 @@ pre: " <b> 4. </b> "
 
 During my internship, I attended three events on AWS Cloud, AI, and software development in Ho Chi Minh City.
 
-### [Event 1](4.1-Event1/)
+### Event 1
+
+[Read event details]({{< relref "/4-EventParticipated/4.1-Event1/" >}}).
 
 &emsp;**Event name:** Buildrathon Kickoff: Code the Future with CMC Global
 
@@ -22,7 +24,9 @@ During my internship, I attended three events on AWS Cloud, AI, and software dev
 
 The event introduced the approximately six-month Buildrathon program, covered AWS Cloud, generative AI, and AI agents, and included career discussions. It helped me plan my next steps: continue studying AWS, try a document question-answering project, and practice explaining technical solutions.
 
-### [Event 2](4.2-Event2/)
+### Event 2
+
+[Read event details]({{< relref "/4-EventParticipated/4.2-Event2/" >}}).
 
 &emsp;**Event name:** AWS Cloud Day & AI Day Hanoi 2026 - Watch Party Ho Chi Minh City
 
@@ -38,7 +42,9 @@ The event introduced the approximately six-month Buildrathon program, covered AW
 
 I watched content streamed from Hanoi and met members of the local community. Topics covering agentic AI, software development, data, and application operations helped me identify areas for further study in testing, security, and system monitoring.
 
-### [Event 3](4.3-Event3/)
+### Event 3
+
+[Read event details]({{< relref "/4-EventParticipated/4.3-Event3/" >}}).
 
 &emsp;**Event name:** AWS for Software & Financial Services Companies Day 2026
 

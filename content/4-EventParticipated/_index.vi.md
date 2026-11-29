@@ -8,7 +8,9 @@ pre: " <b> 4. </b> "
 
 Trong thời gian thực tập, mình đã tham gia ba sự kiện về AWS Cloud, AI và phát triển phần mềm tại TP. Hồ Chí Minh.
 
-### [Event 1](4.1-Event1/)
+### Event 1
+
+[Xem chi tiết sự kiện]({{< relref "/4-EventParticipated/4.1-Event1/" >}}).
 
 &emsp;**Tên sự kiện:** Buildrathon Kickoff: Code the Future with CMC Global
 
@@ -22,7 +24,9 @@ Trong thời gian thực tập, mình đã tham gia ba sự kiện về AWS Clou
 
 Sự kiện giới thiệu lộ trình Buildrathon kéo dài khoảng sáu tháng, các chủ đề AWS Cloud, Generative AI và AI Agent, cùng phần chia sẻ nghề nghiệp. Sau buổi tham dự, mình có thêm định hướng học AWS, thử một dự án hỏi đáp tài liệu và rèn kỹ năng trình bày giải pháp kỹ thuật.
 
-### [Event 2](4.2-Event2/)
+### Event 2
+
+[Xem chi tiết sự kiện]({{< relref "/4-EventParticipated/4.2-Event2/" >}}).
 
 &emsp;**Tên sự kiện:** AWS Cloud Day & AI Day Hanoi 2026 - Watch Party Ho Chi Minh City
 
@@ -38,7 +42,9 @@ Sự kiện giới thiệu lộ trình Buildrathon kéo dài khoảng sáu thán
 
 Mình theo dõi nội dung được phát trực tuyến từ Hà Nội và giao lưu với cộng đồng tại TP. Hồ Chí Minh. Các chủ đề về Agentic AI, phát triển phần mềm, dữ liệu và vận hành ứng dụng giúp mình xác định những nội dung cần học tiếp về kiểm thử, bảo mật và giám sát hệ thống.
 
-### [Event 3](4.3-Event3/)
+### Event 3
+
+[Xem chi tiết sự kiện]({{< relref "/4-EventParticipated/4.3-Event3/" >}}).
 
 &emsp;**Tên sự kiện:** AWS for Software & Financial Services Companies Day 2026
 
