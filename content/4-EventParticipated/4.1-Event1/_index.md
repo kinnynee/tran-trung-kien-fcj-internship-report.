@@ -117,11 +117,11 @@ After the event, I felt more motivated to study AWS regularly and take part in F
 
 ### Event photos
 
-![Group photo at Buildrathon Kickoff](images/buildrathon-kickoff-group.png)
+![Group photo at Buildrathon Kickoff](/images/4-EventParticipated/4.1-Event1/buildrathon-kickoff-group.png)
 
-![With fellow attendees in the event room](images/buildrathon-kickoff-attendees.png)
+![With fellow attendees in the event room](/images/4-EventParticipated/4.1-Event1/buildrathon-kickoff-attendees.png)
 
-![Presentation screen at the event](images/buildrathon-kickoff-presentation.png)
+![Presentation screen at the event](/images/4-EventParticipated/4.1-Event1/buildrathon-kickoff-presentation.png)
 
 ### References
 

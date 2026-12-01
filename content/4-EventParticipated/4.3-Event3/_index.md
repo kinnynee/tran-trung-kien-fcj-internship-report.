@@ -247,7 +247,7 @@ I plan to start with a small application using AWS and gradually add testing, mo
 
 ### Event photos
 
-![Photo with fellow attendees at AWS for Software & Financial Services Companies Day 2026](images/aws-software-financial-services-day-2026.png)
+![Photo with fellow attendees at AWS for Software & Financial Services Companies Day 2026](/images/4-EventParticipated/4.3-Event3/aws-software-financial-services-day-2026.png)
 
 ### References
 

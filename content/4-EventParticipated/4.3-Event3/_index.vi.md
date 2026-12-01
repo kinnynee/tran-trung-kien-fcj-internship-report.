@@ -247,7 +247,7 @@ Tôi dự định bắt đầu với một ứng dụng nhỏ có sử dụng AW
 
 ### Một số hình ảnh tại sự kiện
 
-![Ảnh chụp cùng những người tham dự tại AWS for Software & Financial Services Companies Day 2026](images/aws-software-financial-services-day-2026.png)
+![Ảnh chụp cùng những người tham dự tại AWS for Software & Financial Services Companies Day 2026](/images/4-EventParticipated/4.3-Event3/aws-software-financial-services-day-2026.png)
 
 ### Tài liệu tham khảo
 

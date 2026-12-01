@@ -154,7 +154,7 @@ The watch party encouraged me to follow more AWS community activities. For futur
 
 ### Event photos
 
-![Group photo with fellow attendees at the AWS Cloud Day & AI Day Watch Party in Ho Chi Minh City](images/anhminhchung.jpg)
+![Group photo with fellow attendees at the AWS Cloud Day & AI Day Watch Party in Ho Chi Minh City](/images/4-EventParticipated/4.2-Event2/anhminhchung.jpg)
 
 *Photo documenting my attendance at Event 2 — the AWS Cloud Day & AI Day Watch Party in Ho Chi Minh City, together with fellow attendees.*
 

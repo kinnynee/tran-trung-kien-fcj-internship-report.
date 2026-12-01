@@ -117,11 +117,11 @@ Sau buổi gặp, tôi có thêm động lực duy trì việc học AWS đều 
 
 ### Một số hình ảnh tại sự kiện
 
-![Ảnh tập thể tại Buildrathon Kickoff](images/buildrathon-kickoff-group.png)
+![Ảnh tập thể tại Buildrathon Kickoff](/images/4-EventParticipated/4.1-Event1/buildrathon-kickoff-group.png)
 
-![Cùng những người tham dự trong hội trường](images/buildrathon-kickoff-attendees.png)
+![Cùng những người tham dự trong hội trường](/images/4-EventParticipated/4.1-Event1/buildrathon-kickoff-attendees.png)
 
-![Màn hình trình chiếu tại sự kiện](images/buildrathon-kickoff-presentation.png)
+![Màn hình trình chiếu tại sự kiện](/images/4-EventParticipated/4.1-Event1/buildrathon-kickoff-presentation.png)
 
 ### Tài liệu tham khảo
 

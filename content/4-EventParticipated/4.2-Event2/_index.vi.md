@@ -154,7 +154,7 @@ Buổi Watch Party giúp tôi có thêm động lực theo dõi các hoạt đ�
 
 ### Một số hình ảnh khi tham gia sự kiện
 
-![Ảnh chụp cùng các bạn tham dự AWS Cloud Day & AI Day Watch Party tại TP. Hồ Chí Minh](images/anhminhchung.jpg)
+![Ảnh chụp cùng các bạn tham dự AWS Cloud Day & AI Day Watch Party tại TP. Hồ Chí Minh](/images/4-EventParticipated/4.2-Event2/anhminhchung.jpg)
 
 *Ảnh minh chứng tôi tham gia Event 2 — AWS Cloud Day & AI Day Watch Party tại TP. Hồ Chí Minh, chụp cùng các bạn tham dự sự kiện.*
 
